@@ -1,4 +1,19 @@
+# General Info
+All of the below options can be enabled/disabled in the configuration files. 
+
+An in-game configuration screen can be opened using `Alt+Q`. Some will require a client restart to change, but most can be toggled on the fly. 
+
+
 # Client-Only Features
+*These will work even if the mod is not installed on the server*
+
+### Black Market
+Add Shard Pouch shard count to the Black Market interface
+- Has a Config option to enable/disable this feature, and to toggle between shorthand (e.g. 976K) or normal (e.g. 976382) counting formats.
+
+<img src="https://github.com/user-attachments/assets/4bd8cd12-ea63-4bb7-aaec-3febd636e16c" width=150>
+
+***
 
 ### Vault Modifier Icon Overlays
 Easily identify which modifiers are active inside a vault.
@@ -23,6 +38,16 @@ Additionally, changes some Bingo vault descriptions:
 
 ***
 
+### Better Abilities Tab
+- Level/unlevel specializations directly from their own entry, not just from the parent ability (no more clicking back onto Javelin just to level Piercing Javelin!)
+- Every ability now shows a full list of all levels, including overlevels
+- All cooldown entries now account for how much CDR you have on your gear
+
+<img src="https://media.discordapp.net/attachments/1278708249742282824/1282282295058894919/Screenshot_2024-09-08_200155.png?ex=66f1e7b2&is=66f09632&hm=b6e27dd671404e63886e45396be15da652fa7f1562025ee688349044d63994c7&=&format=webp&quality=lossless&width=1045&height=905" width=150>
+<img src="https://media.discordapp.net/attachments/1278708249742282824/1282594072317661224/image.png?ex=66f26150&is=66f10fd0&hm=896295c7582237f73a89cb20e58b0163276381c39bbc4671296c0c0deac51240&=&format=webp&quality=lossless&width=1040&height=905" width=150>
+
+***
+
 ### Vault Station Keybinds
 Allows using keybinds to craft/forge/reroll items in the various toolstations in Vault Hunters:
 - Bounty Table
@@ -33,6 +58,99 @@ Allows using keybinds to craft/forge/reroll items in the various toolstations in
 - Modifier Workbench
 - Vault Enchanter
 
+Default Keybind to forge a single item: `Spacebar`
 Holding `Shift` + `Spacebar` + `Right-click` will allow you to rapidly craft many items in the Vault Forge
 
 [Preview video](https://discord.com/channels/889424759018901514/1279533819912781898/1281641708714725376)
+
+*** 
+
+### Skill Altars
+Your **Vault Hunters** keybinds are now stored alongside your skill altar configs. This allows you to auto-switch ability hotkeys when you change your skill loadouts. This does not affect keybinds for other mods/vanilla minecraft. 
+  - You will have to re-save your skill loadouts in order for this to work (I've overwritten the save handler so you don't have to change your skills in order to save them again, but just make sure you have your keybinds set before you hit save) 
+  - **Please note** This does not yet automatically change your configs when you move between worlds/servers! If you change your keybinds in another world, you will have to toggle another skill in the altar to re-synchronise with your current world's keybinds
+
+***
+
+### Cake Vault Overlays
+- Change the cake vault overlay vignette color (cycles between default pink, blue, green and yellow). 
+    - Default keybind: `Ctrl + =`
+- Change the cake vault overlay vignette to instead show radar icons next to cake icon at the top. 
+    - Default keybind: `Ctrl + -`
+
+Both options can also be changed in the config menu if you want to remove the keybind
+
+<img src="https://github.com/user-attachments/assets/874e5019-4906-43d1-813e-9f0c61dfcc43" width=250>
+<img src="https://github.com/user-attachments/assets/c95c22b8-0bd9-440e-969a-9838bb87a8aa" width=200>
+
+***
+
+### Scavenger Vaults
+- Shows how many scavenger items are in your inventory on the HUD
+- Highlights inventory items that are required by the current scavenger vault
+
+<img src="https://github.com/user-attachments/assets/ff965dec-e137-48ad-8bb8-568879518788" width=200>
+<img src="https://github.com/user-attachments/assets/854f0a01-cfec-414b-9244-04ceeb0fb36f" width=200>
+
+
+***
+
+### Paradox Vaults
+- Shows how many Blessings are in your inventory on the HUD
+- Highlights inventory blessings that are required by the current paradox vault
+- Hold `SHIFT` in Paradox vaults to enlarge the gate unlock text to make it visible from a distance. 
+  - Note: This is supposed to be for BUILD mode only, but it also shows up in RUN mode, which could be annoying - can be toggled in the config menu (`Alt+Q`) to mitigate this
+
+<img src="https://github.com/user-attachments/assets/c9c00ebd-4e4d-4d0a-91d7-d7b82b7ea832" width=200>
+<img src="https://github.com/user-attachments/assets/0f3096bf-399d-409b-b62a-177197ccd74a" width=200>
+
+
+*** 
+
+### Brazier Vaults
+Brazier icons/text get larger the further away you are to improve legibility. The displayed information can also be cycled in the in-game config menu:
+  - DEFAULT: Default rendering (icons, labels and descriptions)
+  - MODE1: Icons are always rendered, and text only renders when you're close to the brazier
+  - MODE2: Icons are always rendered, and text only renders when you hold shift
+  - MODE3: Icons and labels are always rendered, and *descriptions* only render when you hold shift
+
+***
+
+### Bingo Vaults
+The opacity of the Bingo Grid can now be configured (From `0=transparent` to `100=opaque`)
+
+<img src="https://github.com/user-attachments/assets/e055ce7b-46ae-4441-9a10-b585a0537233" width=200>
+
+
+***
+
+### Gear Cooldowns
+
+Vault gear that is on cooldown in your inventory can now render with a countdown timer overlayed on top. 
+
+<img src="https://github.com/user-attachments/assets/e1f91f9b-91fd-4fb2-8b21-a3e3fd31e9b7" width=200>
+
+***
+
+### HUD Positioning
+God Altar HUD can be moved to any position on the screen (mainly for streamers whose chat covers the objectives) 
+
+<img src="https://github.com/user-attachments/assets/614dab79-7c82-4093-8aec-044e4a05b8fc" width=200>
+
+***
+
+### Inventory Magnets
+- Adds a keybind to toggle magnets on/off while inside an inventory. Useful if you try to throw something out of your inventory only for it to get sucked back up by your magnet
+
+<img src="https://github.com/user-attachments/assets/1d81c395-3884-45b7-a8d9-e122c45b5e8b" width=200>
+
+***
+
+# Client and Server Features
+*These will only work if the mod is installed on the server too*
+
+### Vault Enchanter
+
+- Adds emerald storage slot to Vault Enchanter
+
+<img src="https://github.com/user-attachments/assets/cb799f09-9e03-4ced-b44d-80000c0f9521" width=200>
