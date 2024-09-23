@@ -146,6 +146,15 @@ God Altar HUD can be moved to any position on the screen (mainly for streamers w
 
 ***
 
+### Shopping Pedestals
+Adds `Bartering` discount to shopping pedestals inside the vault. 
+- **Important** - you have to manually enter your bartering discount in the config menu (`Alt+Q`) for now as I don't know how to cleanly access the expertise information from the client-side yet. 
+
+<img src="https://github.com/user-attachments/assets/99ca422e-9546-48b3-85ab-f19f19516c24" width=200>
+
+
+***
+
 # Client and Server Features
 *These will only work if the mod is installed on the server too*
 
