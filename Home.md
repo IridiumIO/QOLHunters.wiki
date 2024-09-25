@@ -155,6 +155,16 @@ Adds `Bartering` discount to shopping pedestals inside the vault.
 
 ***
 
+### Ability Multicasting
+Multiple abilities can be bound to the same hotkey and all will fire together
+
+***
+
+### Chain open Booster Packs
+When you select a card from a booster pack, the next booster pack in your inventory will automatically open.
+
+***
+
 # Client and Server Features
 *These will only work if the mod is installed on the server too*
 
