@@ -107,6 +107,13 @@ Both options can also be changed in the config menu if you want to remove the ke
 
 *** 
 
+### Inventory Rarity Highlighter
+Vault gear is highlighted according to rarity when you hold `SHIFT` while in an inventory screen or a backpack
+
+<img src="https://cdn.discordapp.com/attachments/1278708249742282824/1289188469180076075/image2.png?ex=66f89293&is=66f74113&hm=4e4331cb6cc32e191c24f6fa53dcd6bd832170f6c1c8ae2c0869692b87c457a4&" width=200>
+
+***
+
 ### Brazier Vaults
 Brazier icons/text get larger the further away you are to improve legibility. The displayed information can also be cycled in the in-game config menu:
   - DEFAULT: Default rendering (icons, labels and descriptions)
@@ -147,10 +154,10 @@ God Altar HUD can be moved to any position on the screen (mainly for streamers w
 ***
 
 ### Shopping Pedestals
-Adds `Bartering` discount to shopping pedestals inside the vault. 
-- **Important** - you have to manually enter your bartering discount in the config menu (`Alt+Q`) for now as I don't know how to cleanly access the expertise information from the client-side yet. 
+- Adds `Bartering` discount to shopping pedestals inside the vault. 
+- Hovering over the Shopping Pedestal will show you how much gold you have in your inventory
 
-<img src="https://github.com/user-attachments/assets/99ca422e-9546-48b3-85ab-f19f19516c24" width=200>
+<img src="https://media.discordapp.net/attachments/1278708249742282824/1289188468567576587/image.png?ex=66f89292&is=66f74112&hm=5ca43c9ae34a98318ddbfc33daee9c2d6f5db05e6d0c3e066d45cf41b07f7749&=&format=webp&quality=lossless&width=2000&height=837" width=200>
 
 
 ***
@@ -163,10 +170,42 @@ Multiple abilities can be bound to the same hotkey and all will fire together
 ### Chain open Booster Packs
 When you select a card from a booster pack, the next booster pack in your inventory will automatically open.
 
+
+***
+
+### Virtual Dehammerizer
+  - Configuration that lets you define a position in the world around which your hammer items will not work. Useful if you're prone to destroying your entire base with one click
+  - Coordinates can be manually entered in the config, or you can `Ctrl + Right-click` with a `Warped Fungus on a Stick` in the world. 
+  - Dehammerizer radius can be set from 5-64 blocks (default = 16). 
+  - Entirely client-sided so it will work on servers too, but **only for you**
+
+<img src="https://cdn.discordapp.com/attachments/1278708249742282824/1289410901287506021/image.png?ex=66f8b8fa&is=66f7677a&hm=021f79d5fad451555ad42433ce05cd5f07b5557643d30e1fcb0ecbfb48e1806c&" width=200>
+
+***
+
+### Treasure Door Labels
+Adds names to treasure doors 
+
+<img src="https://cdn.discordapp.com/attachments/1278708249742282824/1289410901853601815/image.png?ex=66f8b8fb&is=66f7677b&hm=b8ddcb6cbf2e0b5aa5fa78caa778e6ca083f71fe3c2e65f423b5a3399a0c6ebb&" width=200>
+
+***
+
+### Text Commands
+- Use `\` commands in chat or search boxes:
+  - `\leg` will enter the `✦` symbol (to search for legendary modifiers)
+  - `\frozen` will enter the `❰` symbol (to search for frozen modifiers)
+
+in AE2 terminal only (since RS doesn't support regex; RS lets you search multiple tags anyway): 
+- typing `#(tag1, tag2, tag...)` will let you search for any gear modifiers in *any* order. 
+  - e.g. `#(green, defensive, foil)`  will find all cards with those words in its tag. To avoid it returning results with "for every Green card in the row" you can be more specific, i.e. `#(Color: green, defensive, foil)`
+  - shorthand also works: `#(green, def, res)`
+
+[Preview Video](https://cdn.discordapp.com/attachments/1278708249742282824/1288864471405695076/2024-09-26_23-47-39.mp4?ex=66f80d93&is=66f6bc13&hm=7c85330a69212b19e85d088da83f83a18af8d2236810587b241099c329135c4c&)
+
 ***
 
 # Client and Server Features
-*These will only work if the mod is installed on the server too*
+*These will only work if the mod is installed on the server too, but if installed on the server, vanilla clients can still connect just fine.*
 
 ### Vault Enchanter
 
