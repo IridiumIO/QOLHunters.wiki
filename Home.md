@@ -7,14 +7,6 @@ An in-game configuration screen can be opened using `Alt+Q`. Some will require a
 # Client-Only Features
 *These will work even if the mod is not installed on the server*
 
-### Black Market
-Add Shard Pouch shard count to the Black Market interface
-- Has a Config option to enable/disable this feature, and to toggle between shorthand (e.g. 976K) or normal (e.g. 976382) counting formats.
-
-<img src="https://github.com/user-attachments/assets/4bd8cd12-ea63-4bb7-aaec-3febd636e16c" width=150>
-
-***
-
 ### Vault Modifier Icon Overlays
 Easily identify which modifiers are active inside a vault.
 
@@ -107,13 +99,6 @@ Both options can also be changed in the config menu if you want to remove the ke
 
 *** 
 
-### Inventory Rarity Highlighter
-Vault gear is highlighted according to rarity when you hold `SHIFT` while in an inventory screen or a backpack
-
-<img src="https://cdn.discordapp.com/attachments/1278708249742282824/1289188469180076075/image2.png?ex=66f89293&is=66f74113&hm=4e4331cb6cc32e191c24f6fa53dcd6bd832170f6c1c8ae2c0869692b87c457a4&" width=200>
-
-***
-
 ### Brazier Vaults
 Brazier icons/text get larger the further away you are to improve legibility. The displayed information can also be cycled in the in-game config menu:
   - DEFAULT: Default rendering (icons, labels and descriptions)
@@ -183,13 +168,6 @@ When you select a card from a booster pack, the next booster pack in your invent
 
 ***
 
-### Treasure Door Labels
-Adds names to treasure doors 
-
-<img src="https://cdn.discordapp.com/attachments/1278708249742282824/1289410901853601815/image.png?ex=66f8b8fb&is=66f7677b&hm=b8ddcb6cbf2e0b5aa5fa78caa778e6ca083f71fe3c2e65f423b5a3399a0c6ebb&" width=200>
-
-***
-
 ### Text Commands
 - Use `\` commands in chat or search boxes:
   - `\leg` will enter the `✦` symbol (to search for legendary modifiers)
@@ -202,13 +180,3 @@ in AE2 terminal only (since RS doesn't support regex; RS lets you search multipl
 
 [Preview Video](https://cdn.discordapp.com/attachments/1278708249742282824/1288864471405695076/2024-09-26_23-47-39.mp4?ex=66f80d93&is=66f6bc13&hm=7c85330a69212b19e85d088da83f83a18af8d2236810587b241099c329135c4c&)
 
-***
-
-# Client and Server Features
-*These will only work if the mod is installed on the server too, but if installed on the server, vanilla clients can still connect just fine.*
-
-### Vault Enchanter
-
-- Adds emerald storage slot to Vault Enchanter
-
-<img src="https://github.com/user-attachments/assets/cb799f09-9e03-4ced-b44d-80000c0f9521" width=200>
